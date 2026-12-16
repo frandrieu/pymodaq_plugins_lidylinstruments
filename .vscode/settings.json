@@ -5,6 +5,7 @@
         ".venv",
         "*/.venv",
         "**/.venv",
-        "/Users/fandrieu/Documents/UV/*/.venv"
+        "/Users/fandrieu/Documents/UV/*/.venv",
+        "/Users/fandrieu/Documents/UV/pmd_2026_TA_bench/pmd53"
     ]
 }
